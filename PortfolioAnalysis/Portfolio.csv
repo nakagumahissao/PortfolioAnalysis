@@ -1,0 +1,36 @@
+Symbol,CompanyName,SharesOwned,PurchasePrice
+MSFT,Microsoft Corp.,53,301.29
+TSLA,Tesla Inc.,88,245.81
+AAPL,Apple Inc.,12,171.60
+GOOGL,Alphabet Inc. (Class A),76,144.05
+JNJ,Johnson & Johnson,29,159.92
+NVDA,Nvidia Corp.,41,891.33
+WMT,Walmart Inc.,95,58.75
+V,Visa Inc.,18,255.48
+KO,Coca-Cola Co.,102,64.19
+PG,Procter & Gamble Co.,34,166.01
+HD,Home Depot Inc.,61,320.55
+DIS,Walt Disney Co.,11,99.88
+XOM,Exxon Mobil Corp.,83,115.70
+CVX,Chevron Corp.,99,150.90
+PFE,Pfizer Inc.,13,32.05
+BABA,Alibaba Group Holding Ltd.,17,74.66
+T,AT&T Inc.,22,18.04
+UNH,UnitedHealth Group Inc.,38,511.95
+CSCO,Cisco Systems Inc.,64,48.52
+INTC,Intel Corp.,111,35.19
+CMCSA,Comcast Corp.,78,41.90
+MRK,Merck & Co. Inc.,20,105.30
+CRM,Salesforce Inc.,47,233.10
+AMGN,Amgen Inc.,55,277.01
+ADBE,Adobe Inc.,14,580.45
+DHR,Danaher Corp.,70,240.22
+TXN,Texas Instruments Inc.,16,181.79
+BA,Boeing Co.,37,201.06
+NKE,Nike Inc.,82,90.50
+PEP,PepsiCo Inc.,51,175.44
+MCD,McDonalds Corp.,90,288.77
+LMT,Lockheed Martin Corp.,33,485.36
+MDLZ,Mondelez International Inc.,25,68.99
+SBUX,Starbucks Corp.,46,85.22
+CAT,Caterpillar Inc.,73,355.03

@@ -1,0 +1,60 @@
+Package: vcpkg-cmake-config
+Version: 2024-05-23
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 0f19c3f53fdc465ada1976dfd35b3a4d9dbb05e6583c25943f0f194669333771
+Status: install ok installed
+
+Package: vcpkg-cmake
+Version: 2024-04-23
+Architecture: x64-windows
+Multi-Arch: same
+Abi: b7f45fa101d3498ec3dff2a2dc4af6938065b29177a55d36f4cf7e79d9f69992
+Status: install ok installed
+
+Package: nlohmann-json
+Version: 3.12.0
+Port-Version: 1
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 4908adc014e7d01b39c52b712efc6542de9acc4634f605367973b90f695ca863
+Description: JSON for Modern C++
+Status: install ok installed
+
+Package: string-view-lite
+Version: 1.8.0
+Port-Version: 1
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: fc7bf22af94ac9f2d09a1188b4d66effa8e8d4064992fe038ef31e86a2749563
+Description: A C++17-like string_view for C++98, C++11 and later in a single-file header-only library
+Status: install ok installed
+
+Package: mio
+Version: 2023-03-03
+Depends: vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: ab5a8d2d661ec56248d76a5c865e3699ba425da2fd863a0751cc75d6d127cde4
+Description: Cross-platform header-only C++11 library for memory mapped file IO.
+Status: install ok installed
+
+Package: hedley
+Version: 15
+Architecture: x64-windows
+Multi-Arch: same
+Abi: cf2ceb770b7fa8ef0036922c39feef08660c558339605e1cf7953291351514e3
+Description: A C/C++ header to help move #ifdefs out of your code
+Status: install ok installed
+
+Package: vincentlaucsb-csv-parser
+Version: 2.3.0
+Depends: hedley, mio, string-view-lite, vcpkg-cmake, vcpkg-cmake-config
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 45393ebb96f352c8feab21059aee780efa6a64c3bd05fd6bf3a6026242abc494
+Description: A modern C++ library for reading, writing, and analyzing CSV (and similar) files.
+Status: install ok installed
+

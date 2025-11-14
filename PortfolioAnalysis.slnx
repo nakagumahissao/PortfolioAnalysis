@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PortfolioAnalysis/PortfolioAnalysis.vcxproj" Id="ea269a5f-de6a-446e-82c7-652d1a524a3a" />
+</Solution>

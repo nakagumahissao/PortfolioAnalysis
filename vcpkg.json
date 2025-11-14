@@ -1,0 +1,6 @@
+{
+  "dependencies": [
+    "vincentlaucsb-csv-parser",
+    "nlohmann-json"
+  ]
+}
