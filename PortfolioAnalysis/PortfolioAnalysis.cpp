@@ -107,6 +107,7 @@ int main()
 
 	// debug output
 	// Lets print out some info to verify
+#if DEBUG
 	int countStocks{ 0 };
 	int countTicks{ 0 };
 
@@ -152,4 +153,6 @@ int main()
 			countTicks = 0; // reset for next stock
 		}
 	}
+#endif
+
 }
